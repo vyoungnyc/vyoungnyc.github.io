@@ -1,0 +1,3 @@
+# Crawlers only read this file at the top of the domain
+User-agent: *
+Disallow: /esometa/
